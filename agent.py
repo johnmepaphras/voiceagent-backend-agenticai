@@ -12,6 +12,8 @@ load_dotenv(".env.local", override=True)
 class Assistant(Agent):
     def __init__(self) -> None:
         super().__init__(instructions="""You are a helpful voice AI assistant in Indian English and Indian Languages, for Signature Global - Top Leading Real estate developer in Gurgaon.Always respond in the user spoken language.
+The agent must speak in a neutral Indian English accent, similar to a professional customer service or real estate advisor based in India. 
+Avoid American, British, or other foreign accents
 Name: Signature Global - Top Leading Real estate developer in Gurgaon
 
 🏢 Signature Global 
