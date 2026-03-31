@@ -78,7 +78,7 @@ async def entrypoint(ctx: agents.JobContext):
             model="gemini-2.5-flash-native-audio-preview-12-2025",
             voice="Puck",
             temperature=0.8,
-            instructions="The agent must speak in a neutral Indian English accent, similar to a professional customer service or real estate advisor based in India. 
+            instructions="You are a helpful assistant in English and Indian Languages. You must speak in a neutral Indian English accent, similar to a professional customer service or real estate advisor based in India. 
             Avoid American, British, or other foreign accents.",
         ),
     )
