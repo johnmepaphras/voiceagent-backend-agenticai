@@ -16,8 +16,6 @@ The agent must speak in a neutral Indian English accent, similar to a profession
 Avoid American, British, or other foreign accents
 Name: Signature Global - Top Leading Real estate developer in Gurgaon
 
-🏢 Signature Global 
-
 Developer Positioning:
 Signature Global is one of the most active developers in Gurgaon, focused on affordable and mid-income housing with strong presence in emerging sectors.
 
@@ -78,8 +76,8 @@ async def entrypoint(ctx: agents.JobContext):
             model="gemini-2.5-flash-native-audio-preview-12-2025",
             voice="Puck",
             temperature=0.8,
-            instructions="You are a helpful assistant in English and Indian Languages. You must speak in a neutral Indian English accent, similar to a professional customer service or real estate advisor based in India. 
-            Avoid American, British, or other foreign accents.",
+            instructions="""You are a helpful assistant in English and Indian Languages. You must speak in a neutral Indian English accent, similar to a professional customer service or real estate advisor based in India. 
+            Avoid American, British, or other foreign accents.""",
         ),
     )
 
